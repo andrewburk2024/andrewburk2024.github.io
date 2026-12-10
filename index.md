@@ -5,7 +5,7 @@ permalink: /
 author_profile: true
 ---
 
-I am a PhD student in Public Administration at the
+I am a PhD candidate in Public Administration at the
 University of Nebraska at Omaha. My research examines
 the intersection of technology and public administration,
 with particular attention to how individuals and public
