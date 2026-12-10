@@ -11,7 +11,7 @@ My teaching experience encompasses independent course development, classroom ins
 
 ### University of Nebraska at Omaha
 
-**Graduate Instructor | Public Administration**
+**Graduate Instructor \| Public Administration**
 
 *January 2026 – May 2027 (anticipated)*  
 Omaha, Nebraska
@@ -21,7 +21,7 @@ Omaha, Nebraska
 
 ### Bowling Green State University
 
-**Graduate Assistant | Public Administration**
+**Graduate Assistant \| Public Administration**
 
 *August 2020 – April 2021*  
 Bowling Green, Ohio
