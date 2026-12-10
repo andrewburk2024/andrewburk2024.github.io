@@ -19,7 +19,7 @@ breadcrumbs: false
 # Author profile
 author:
   name: "Andrew D. Burk"
-  avatar: "https://github.com/andrewdburk/andrewdburk.github.io/blob/main/_assets/_images/professional-photo.jpg"
+  avatar: "/assets/images/professional-photo.jpg"
   bio: "PhD Student in Public Administration"
   location: "Omaha, Nebraska"
   employer: "University of Nebraska at Omaha"
