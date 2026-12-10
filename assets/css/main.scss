@@ -1,0 +1,19 @@
+---
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/default";
+@import "minimal-mistakes";
+
+/* Increase author avatar size */
+.author__avatar {
+  width: 100%;
+  height: auto;
+}
+
+.author__avatar img {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+}
