@@ -1,14 +1,56 @@
-remote_theme: andrewdburk/minimal-mistakes
 
-title: "Andrew Burk"
-description: "Personal website showcasing research"
+# Theme settings
+remote_theme: "andrewdburk/minimal-mistakes"
+minimal_mistakes_skin: "default"
 
+# Site settings
+locale: "en-US"
+title: "Andrew D. Burk"
+name: "Andrew D. Burk"
+description: "Public Administration Researcher"
 url: "https://andrewdburk.github.io"
 baseurl: ""
 repository: "andrewdburk/andrewdburk.github.io"
 
-minimal_mistakes_skin: "default"
+# Site functionality
+search: false
+breadcrumbs: false
 
+# Author profile
+author:
+  name: "Andrew D. Burk"
+  avatar: "/assets/images/profile.jpg"
+  bio: "PhD Student in Public Administration"
+  location: "Omaha, Nebraska"
+  employer: "University of Nebraska at Omaha"
+
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/andrewdburk"
+
+# Footer
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/andrewdburk"
+
+# Plugins
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
+  - jekyll-sitemap
+  - jekyll-feed
+
+# Default page settings
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      share: false
+      comments: false
+      read_time: false
