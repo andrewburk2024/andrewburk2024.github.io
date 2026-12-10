@@ -24,6 +24,10 @@ author:
   location: "Omaha, Nebraska"
   employer: "University of Nebraska at Omaha"
 
+  links:
+    - label: "Google Scholar (11 citations)"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=749-uPYAAAAJ"
 
 # Footer
 
