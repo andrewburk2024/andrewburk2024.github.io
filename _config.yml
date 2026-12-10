@@ -1,3 +1,7 @@
 remote_theme: andrewburk2024/minimal-mistakes
 title: Andrew Burk's homepage
 description: Personal website showcasing research
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
