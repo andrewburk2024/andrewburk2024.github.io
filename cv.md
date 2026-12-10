@@ -5,4 +5,4 @@ permalink: /cv/
 author_profile: true
 ---
 
-[Download my Curriculum Vitae (PDF)](/assets/documents/Andrew_Burk_CV.pdf)
+[Download my Curriculum Vitae (PDF)](/assets/documents/Andrew-Burk-CV.pdf)
