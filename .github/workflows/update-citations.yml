@@ -1,0 +1,87 @@
+name: Update Google Scholar Citations
+
+on:
+  schedule:
+    - cron: "17 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scholar-citations
+  cancel-in-progress: false
+
+jobs:
+  update-citations:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Retrieve citation statistics
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.parse
+          from datetime import datetime, timezone
+
+          params = {
+              "engine": "google_scholar_author",
+              "author_id": "749-uPYAAAAJ",
+              "hl": "en",
+              "api_key": os.environ["SERPAPI_KEY"]
+          }
+
+          url = "https://serpapi.com/search.json?" + urllib.parse.urlencode(params)
+
+          try:
+              with urllib.request.urlopen(url, timeout=60) as response:
+                  data = json.load(response)
+          except Exception:
+              raise SystemExit("Google Scholar API request failed.")
+
+          if "error" in data:
+              raise SystemExit("SerpApi returned an error.")
+
+          metrics = {}
+          for item in data["cited_by"]["table"]:
+              for name, values in item.items():
+                  metrics[name] = values["all"]
+
+          if not isinstance(metrics.get("citations"), int):
+              raise SystemExit("Invalid citation count.")
+
+          result = {
+              "citations": metrics["citations"],
+              "h_index": metrics.get("h_index"),
+              "i10_index": metrics.get("i10_index"),
+              "last_updated": datetime.now(timezone.utc).isoformat()
+          }
+
+          os.makedirs("scholar-data", exist_ok=True)
+
+          with open("scholar-data/citations.json", "w") as file:
+              json.dump(result, file, indent=2)
+
+          print("Total citations:", result["citations"])
+          PY
+
+      - name: Publish citation statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd scholar-data
+
+          git init -b scholar-stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add citations.json
+          git commit -m "Update Google Scholar citation statistics"
+
+          gh auth setup-git
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git push --force origin scholar-stats
