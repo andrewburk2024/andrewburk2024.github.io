@@ -34,5 +34,5 @@ of national cyberinfrastructure.
 - Ethical dimensions of technology implementation
 - National cyberinfrastructure utilization
 
-[View My Research](/research/){: .btn .btn--primary}
+[View My Research](/publications/){: .btn .btn--primary}
 [View My CV](/cv/){: .btn .btn--inverse}
