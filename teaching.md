@@ -5,9 +5,7 @@ permalink: /teaching/
 author_profile: true
 ---
 
-My teaching experience includes independent course development,
-classroom instruction, assessment design, and student evaluation
-within public administration.
+My teaching experience encompasses independent course development, classroom instruction, assessment design, and student evaluation within public administration. My teaching interests emphasize the intersection of public administration theory, technology, and professional practice.
 
 ## Teaching Experience
 
@@ -18,12 +16,8 @@ within public administration.
 *January 2026 – May 2027 (anticipated)*  
 Omaha, Nebraska
 
-- Independently designed and developed course content,
-  assignments, and lecture materials.
-- Developed instructional materials connecting public
-  administration concepts to practice.
-- Evaluated student assignments and provided timely,
-  constructive feedback.
+- Independently designed and developed course content, assignments, and lecture materials.
+- Evaluated student assignments and provided timely, constructive feedback.
 
 ### Bowling Green State University
 
@@ -38,11 +32,17 @@ Bowling Green, Ohio
 
 ## Courses Taught
 
-### University of Nebraska at Omaha
+### Strategic Planning
 
--**Strategic Planning**
+**University of Nebraska at Omaha**
 
--**AI in Emergency/Crisis Management**
+This course examines strategic planning processes, frameworks, and practices within organizational settings. Particular attention is given to connecting strategic planning theory with practical applications.
+
+### Special Topics: AI in Emergency/Crisis Management
+
+**University of Nebraska at Omaha**
+
+This course explores the intersection of artificial intelligence and emergency and crisis management, emphasizing the opportunities, challenges, and implications of incorporating AI into emergency management practices.
 
 ## Teaching Interests
 
@@ -50,4 +50,6 @@ Bowling Green, Ohio
 - Public Management
 - Strategic Planning
 - Artificial Intelligence in Public Administration
+- Emergency and Crisis Management
 - Technology and Public Organizations
+- Technology Adoption and Implementation
