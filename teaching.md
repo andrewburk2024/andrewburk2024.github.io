@@ -40,8 +40,9 @@ Bowling Green, Ohio
 
 ### University of Nebraska at Omaha
 
-**Strategic Planning**
-**AI in Emergency/Crisis Management**
+-**Strategic Planning**
+
+-**AI in Emergency/Crisis Management**
 
 ## Teaching Interests
 
