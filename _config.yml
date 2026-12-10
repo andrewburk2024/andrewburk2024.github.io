@@ -1,6 +1,13 @@
 remote_theme: andrewdburk/minimal-mistakes
-title: Andrew Burk's homepage
-description: Personal website showcasing research
+
+title: "Andrew Burk"
+description: "Personal website showcasing research"
+
+url: "https://andrewdburk.github.io"
+baseurl: ""
+repository: "andrewdburk/andrewdburk.github.io"
+
+minimal_mistakes_skin: "default"
 
 plugins:
   - jekyll-remote-theme
