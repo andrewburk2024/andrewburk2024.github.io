@@ -21,4 +21,4 @@ Information about my teaching experience.
 
 ## Contact
 
-Email: your-email@example.com
+Email: andrewburk@unomaha.edu
