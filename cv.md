@@ -33,11 +33,10 @@ My curriculum vitae provides an overview of my education, research, publications
 
 <div class="cv-viewer">
   <iframe
-    src="/assets/documents/Andrew-Burk-CV.pdf#view=FitH"
+    class="cv-pdf"
+    src="/assets/documents/Andrew-Burk-CV.pdf#zoom=page-width"
     title="Andrew D. Burk - Curriculum Vitae"
-    width="100%"
-    height="700"
-    style="border: none;">
+    loading="eager">
   </iframe>
 </div>
 
