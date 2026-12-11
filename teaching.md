@@ -51,7 +51,7 @@ Ultimately, my goal as an educator is to support the development of critically e
 
 **Graduate Instructor \| Public Administration**
 
-*January 2026 – May 2027 (anticipated)*  
+*January 2026 – Present*  
 Omaha, Nebraska
 
 - Independently designed and developed course content, assignments, and lecture materials.
