@@ -31,20 +31,3 @@ My curriculum vitae provides an overview of my education, research, publications
 
 </div>
 
-<details class="cv-preview">
-  <summary>Preview Curriculum Vitae</summary>
-  <div class="cv-viewer">
-    <object
-      data="/assets/documents/Andrew-Burk-CV.pdf"
-      type="application/pdf">
-      <p>
-        If the preview is unavailable,
-        <a href="/assets/documents/Andrew-Burk-CV.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
-          open my CV in a new tab.
-        </a>
-      </p>
-    </object>
-  </div>
-</details>
