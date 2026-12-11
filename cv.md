@@ -33,11 +33,9 @@ My curriculum vitae provides an overview of my education, research, publications
 
 <div class="cv-viewer">
   <object
-    data="{{ '/assets/documents/Andrew-Burk-CV.pdf' | relative_url }}"
-    type="application/pdf"
-    width="100%"
-    height="1000">
-    <p>Your browser does not support embedded PDFs.
+    data="/assets/documents/Andrew-Burk-CV.pdf"
+    type="application/pdf">
+    <p>
       <a href="/assets/documents/Andrew-Burk-CV.pdf">
         View my curriculum vitae.
       </a>
