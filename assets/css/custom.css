@@ -100,3 +100,172 @@
   font-weight: 600;
   letter-spacing: 0.4px;
 }
+
+
+/* =========================================
+   Academic Navy Color Scheme
+   ========================================= */
+
+:root {
+  --academic-navy: #233e5c;
+  --academic-navy-dark: #172b40;
+  --academic-blue-light: #eef2f5;
+  --academic-text: #3d4144;
+  --academic-border: #dce0e3;
+}
+
+/* Navigation bar */
+
+.masthead {
+  border-top: 5px solid var(--academic-navy);
+  border-bottom: 1px solid var(--academic-border);
+}
+
+.greedy-nav a {
+  color: var(--academic-navy);
+}
+
+.greedy-nav a:hover {
+  color: var(--academic-navy-dark);
+}
+
+.greedy-nav .visible-links a::before {
+  background: var(--academic-navy);
+}
+
+/* Website title */
+
+.greedy-nav .site-title {
+  color: var(--academic-navy);
+  font-weight: 700;
+}
+
+/* Page titles and section headings */
+
+.page__title,
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.page__content h4 {
+  color: var(--academic-navy);
+}
+
+.page__content h2 {
+  border-bottom: 1px solid var(--academic-border);
+}
+
+/* Author sidebar */
+
+.sidebar .author__name {
+  color: var(--academic-navy);
+}
+
+.author__urls a {
+  color: var(--academic-navy);
+}
+
+.author__urls a:hover {
+  color: var(--academic-navy-dark);
+}
+
+/* Main content hyperlinks */
+
+.page__content a:not(.btn) {
+  color: var(--academic-navy);
+}
+
+.page__content a:not(.btn):hover {
+  color: var(--academic-navy-dark);
+}
+
+/* Primary buttons */
+
+.btn--primary,
+.btn--primary:visited {
+  background-color: var(--academic-navy);
+  color: #ffffff;
+}
+
+.btn--primary:hover,
+.btn--primary:focus {
+  background-color: var(--academic-navy-dark);
+  color: #ffffff;
+}
+
+/* Secondary buttons */
+
+.btn--inverse,
+.btn--inverse:visited {
+  background-color: #ffffff;
+  color: var(--academic-navy);
+  border: 1px solid var(--academic-navy);
+}
+
+.btn--inverse:hover,
+.btn--inverse:focus {
+  background-color: var(--academic-blue-light);
+  color: var(--academic-navy-dark);
+}
+
+/* Publication keywords */
+
+.publication-keywords span {
+  background-color: var(--academic-blue-light);
+  color: var(--academic-navy);
+  border-color: var(--academic-border);
+}
+
+/* Publication metadata */
+
+.publication-type {
+  color: var(--academic-navy);
+}
+
+/* Expandable abstracts */
+
+.publication-abstract summary {
+  color: var(--academic-navy);
+}
+
+.publication-abstract summary:hover {
+  color: var(--academic-navy-dark);
+}
+
+/* Research project labels */
+
+.research-status {
+  background-color: var(--academic-blue-light);
+  color: var(--academic-navy);
+  border-left-color: var(--academic-navy);
+}
+
+/* Table of contents */
+
+.toc .nav__title {
+  background-color: var(--academic-navy);
+  color: #ffffff;
+}
+
+.toc .active a {
+  background-color: var(--academic-blue-light);
+  color: var(--academic-navy);
+}
+
+/* Footer */
+
+.page__footer {
+  background-color: var(--academic-blue-light);
+  border-top: 1px solid var(--academic-border);
+  color: var(--academic-navy);
+}
+
+.page__footer a {
+  color: var(--academic-navy);
+}
+
+/* Text selection */
+
+::selection {
+  background-color: var(--academic-navy);
+  color: #ffffff;
+}
