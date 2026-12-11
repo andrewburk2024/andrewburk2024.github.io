@@ -86,3 +86,17 @@
   margin-bottom: 5px;
   line-height: 1.6;
 }
+
+/* Research project labels */
+
+.research-status {
+  display: inline-block;
+  background-color: #eef2f5;
+  color: #233e5c;
+  border-left: 3px solid #233e5c;
+  padding: 6px 12px;
+  margin-bottom: 15px;
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
