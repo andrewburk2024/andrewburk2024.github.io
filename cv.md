@@ -1,3 +1,4 @@
+
 ---
 layout: single
 title: "Curriculum Vitae"
@@ -14,14 +15,14 @@ My curriculum vitae provides an overview of my education, research, publications
 
 <div class="cv-actions">
 
-  <a href="{{ '/assets/documents/Andrew-Burk-CV.pdf' | relative_url }}"
+  <a href="/assets/documents/Andrew-Burk-CV.pdf"
      class="btn btn--primary"
      download>
     <i class="fas fa-download" aria-hidden="true"></i>
     Download CV (PDF)
   </a>
 
-  <a href="{{ '/assets/documents/Andrew-Burk-CV.pdf' | relative_url }}"
+  <a href="/assets/documents/Andrew-Burk-CV.pdf"
      class="btn btn--inverse"
      target="_blank"
      rel="noopener noreferrer">
@@ -31,13 +32,20 @@ My curriculum vitae provides an overview of my education, research, publications
 
 </div>
 
-<div class="cv-viewer">
-  <iframe
-    class="cv-pdf"
-    src="https://andrewdburk.github.io/assets/documents/Andrew-Burk-CV.pdf#zoom=page-width"
-    title="Andrew D. Burk - Curriculum Vitae"
-    loading="eager">
-  </iframe>
-</div>
-
-If the embedded document does not display correctly, please use the download or open-in-new-tab options above.
+<details class="cv-preview">
+  <summary>Preview Curriculum Vitae</summary>
+  <div class="cv-viewer">
+    <object
+      data="/assets/documents/Andrew-Burk-CV.pdf"
+      type="application/pdf">
+      <p>
+        If the preview is unavailable,
+        <a href="/assets/documents/Andrew-Burk-CV.pdf"
+           target="_blank"
+           rel="noopener noreferrer">
+          open my CV in a new tab.
+        </a>
+      </p>
+    </object>
+  </div>
+</details>
