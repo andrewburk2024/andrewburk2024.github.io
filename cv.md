@@ -32,10 +32,17 @@ My curriculum vitae provides an overview of my education, research, publications
 </div>
 
 <div class="cv-viewer">
-  <iframe
-    src="{{ '/assets/documents/Andrew-Burk-CV.pdf' | relative_url }}"
-    title="Andrew D. Burk - Curriculum Vitae">
-  </iframe>
+  <object
+    data="{{ '/assets/documents/Andrew-Burk-CV.pdf' | relative_url }}"
+    type="application/pdf"
+    width="100%"
+    height="1000">
+    <p>Your browser does not support embedded PDFs.
+      <a href="/assets/documents/Andrew-Burk-CV.pdf">
+        View my curriculum vitae.
+      </a>
+    </p>
+  </object>
 </div>
 
 If the embedded document does not display correctly, please use the download or open-in-new-tab options above.
