@@ -3,15 +3,19 @@ layout: single
 title: "Research"
 permalink: /research/
 author_profile: true
+toc: true
+toc_label: "Research Areas"
+toc_icon: "book"
+toc_sticky: true
 ---
 
 ## Research Overview
 
-My research examines the intersection of technology, public management, and public organizations. I am particularly interested in understanding the individual, organizational, and ethical dimensions of technology adoption, implementation, and use.
+My research examines the intersection of technology, public management, and public organizations, with particular attention to the individual, organizational, and ethical dimensions of technology adoption, implementation, and use.
 
-My research draws upon public administration, technology adoption theories, sociotechnical systems theory, and administrative ethics to examine how individuals and organizations interact with technology. Through this scholarship, I seek to contribute to both theoretical developments in public administration and practical approaches to managing technology within public organizations.
+A central question guiding my scholarship is how the relationships between individuals, organizations, and technology shape technology use and its consequences within public organizations. Drawing upon technology adoption theories, sociotechnical systems theory, and administrative ethics, my research seeks to advance theoretical understandings of these relationships while informing public management practice.
 
-My primary research agenda encompasses artificial intelligence, technology implementation, and cyberinfrastructure. My complementary research interests include nonprofit management, philanthropy, and public policy.
+My primary research agenda encompasses artificial intelligence, technology implementation, and cyberinfrastructure. My complementary scholarship examines nonprofit management, philanthropy, and public policy.
 
 ## Artificial Intelligence and Public Management
 
@@ -37,11 +41,13 @@ By examining these relationships, this research seeks to inform strategies for A
 
 ## Technology Implementation and Administrative Ethics
 
-My research examines the human dimensions of technology implementation within public organizations. I am particularly interested in how technological and organizational changes interact with human needs, ethical considerations, and organizational relationships.
+<div class="research-status">Independent Research</div>
 
-Drawing upon care ethics, Maslow's theory of human motivation, and sociotechnical systems theory, my research explores how the misalignment of technology implementation with social and organizational systems can affect individuals within public organizations.
+My research examines the human and ethical dimensions of technology implementation within public organizations, with particular attention to the consequences of misalignment between technological change and the social systems in which it occurs.
 
-This research seeks to contribute to more human-centered approaches to technology implementation that recognize the importance of both technical performance and human needs.
+Drawing upon care ethics, Maslow’s theory of human motivation, and sociotechnical systems theory, this scholarship explores how technology implementation can affect the fulfillment of human needs within organizational settings.
+
+Through this research, I seek to advance a human-centered understanding of technology implementation that recognizes the importance of aligning technical objectives with social and ethical considerations rather than prioritizing technological performance in isolation.
 
 ### Research Interests
 
@@ -62,11 +68,13 @@ This research seeks to contribute to more human-centered approaches to technolog
 
 <div class="research-status">National Science Foundation-Funded Research</div>
 
-I contribute to a National Science Foundation-funded research project examining the development and utilization of national cyberinfrastructure.
+I contribute to a National Science Foundation-funded research project examining the development, organization, and utilization of national cyberinfrastructure.
 
-This research examines advanced research computing resources provided through TeraGrid, the Extreme Science and Engineering Discovery Environment (XSEDE), and the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS).
+Drawing upon longitudinal data spanning more than two decades of advanced research computing activity, this research examines resource utilization across TeraGrid, XSEDE, and ACCESS.
 
-My research focuses on understanding how organizational and sociotechnical characteristics relate to the utilization of cyberinfrastructure resources. This work also involves examining research teams, resource allocation and usage, and the development of interactive data visualizations to support decision-making.
+My research focuses on how organizational and sociotechnical characteristics relate to cyberinfrastructure resource usage, with particular attention to research teams, collaboration, and resource allocation.
+
+This work also involves the development of interactive data visualizations and dashboards designed to support evidence-informed decision-making in the management and provision of advanced research computing services.
 
 ### Research Interests
 
@@ -86,6 +94,8 @@ My research focuses on understanding how organizational and sociotechnical chara
 
 ## Nonprofit Management and Public Policy
 
+<div class="research-status">Complementary Research</div>
+
 In addition to my primary research agenda, my scholarship examines nonprofit management, philanthropy, grantmaking, and public policy.
 
 My nonprofit research explores the relationships between philanthropic institutions, nonprofit organizations, and communities, with particular attention to resource distribution, organizational control, and technology-enabled philanthropy.
@@ -100,6 +110,12 @@ My public policy research also examines policy diffusion and the adoption of sta
 - **Diffusion of Prior Authorization Prohibition on Medications for Opioid Use Disorder: An Event History Analysis** — Revise and resubmit.
 
 [View All Publications](/publications/){: .btn .btn--primary}
+
+## Future Research Agenda
+
+My future research will continue to examine the relationships between technology, individuals, and public organizations. I am particularly interested in advancing research on artificial intelligence adoption and use, the organizational conditions surrounding technology implementation, and the ethical implications of technological change.
+
+Through this research, I seek to contribute to public administration scholarship while developing practical insights that support effective and human-centered technology management within public organizations.
 
 ## Research Collaboration
 
