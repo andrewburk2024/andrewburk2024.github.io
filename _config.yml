@@ -33,6 +33,10 @@ author:
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/andrew-d-burk/"
 
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:andrewburk@unomaha.edu"
+
 # Footer
 
 # Plugins
