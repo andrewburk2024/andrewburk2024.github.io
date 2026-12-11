@@ -13,7 +13,7 @@ author_profile: true
 
 **Burk, A.** (2024).
 
-*Administrative Theory & Praxis*, 1–16.
+*Administrative Theory & Praxis, 47*(2), 125-140.
 
 <div class="publication-keywords">
   <span>Care Ethics</span>
