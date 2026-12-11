@@ -405,42 +405,58 @@
 
 }
 
-/* Embedded CV viewer */
+
+/* =========================================
+   Expandable CV Preview
+   ========================================= */
+
+.cv-preview {
+  background-color: var(--academic-blue-light, #eef2f5);
+  border: 1px solid var(--academic-border, #dce0e3);
+  border-radius: 6px;
+  padding: 15px;
+  margin: 20px 0;
+}
+
+.cv-preview summary {
+  color: var(--academic-navy, #233e5c);
+  font-weight: 600;
+  font-size: 0.85em;
+  cursor: pointer;
+}
+
+.cv-preview summary:hover {
+  color: var(--academic-navy-dark, #172b40);
+}
+
+.cv-preview[open] summary {
+  margin-bottom: 15px;
+}
+
+/* PDF preview dimensions */
 
 .cv-viewer {
-  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.cv-viewer object {
+  display: block;
   width: 100%;
   height: 700px;
-  margin: 20px 0;
-  padding: 0;
-  border: 1px solid #dce0e3;
-  border-radius: 6px;
-  overflow: hidden;
-  background: #ffffff;
-}
-
-.cv-viewer iframe.cv-pdf {
-  position: static !important;
-  display: block !important;
-  width: 100% !important;
-  height: 100% !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: none !important;
-}
-
-/* Override responsive video wrapper if present */
-
-.cv-viewer .fluid-width-video-wrapper {
-  width: 100% !important;
-  height: 100% !important;
-  padding: 0 !important;
+  max-height: 75vh;
+  border: none;
 }
 
 /* Mobile layout */
 
 @media (max-width: 767px) {
-  .cv-viewer {
+  .cv-viewer object {
     height: 450px;
   }
 }
+
