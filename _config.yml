@@ -37,6 +37,10 @@ author:
       icon: "fas fa-fw fa-envelope"
       url: "mailto:andrewburk@unomaha.edu"
 
+    - label: "Curriculum Vitae"
+      icon: "fas fa-fw fa-file-pdf"
+      url: "/assets/documents/Andrew-Burk-CV.pdf"
+
 # Footer
 
 # Plugins
