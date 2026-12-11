@@ -34,7 +34,7 @@ My curriculum vitae provides an overview of my education, research, publications
 <div class="cv-viewer">
   <iframe
     class="cv-pdf"
-    src="/assets/documents/Andrew-Burk-CV.pdf#zoom=page-width"
+    src="https://andrewdburk.github.io/assets/documents/Andrew-Burk-CV.pdf#zoom=page-width"
     title="Andrew D. Burk - Curriculum Vitae"
     loading="eager">
   </iframe>
