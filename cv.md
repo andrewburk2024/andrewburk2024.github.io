@@ -5,4 +5,37 @@ permalink: /cv/
 author_profile: true
 ---
 
-[Download my Curriculum Vitae (PDF)](/assets/documents/Andrew-Burk-CV.pdf)
+<div class="cv-updated">
+  <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+  Last updated: December 2026
+</div>
+
+My curriculum vitae provides an overview of my education, research, publications, teaching experience, and professional activities.
+
+<div class="cv-actions">
+
+  <a href="{{ '/assets/documents/Andrew_Burk_CV.pdf' | relative_url }}"
+     class="btn btn--primary"
+     download>
+    <i class="fas fa-download" aria-hidden="true"></i>
+    Download CV (PDF)
+  </a>
+
+  <a href="{{ '/assets/documents/Andrew_Burk_CV.pdf' | relative_url }}"
+     class="btn btn--inverse"
+     target="_blank"
+     rel="noopener noreferrer">
+    <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+    Open in New Tab
+  </a>
+
+</div>
+
+<div class="cv-viewer">
+  <iframe
+    src="{{ '/assets/documents/Andrew_Burk_CV.pdf' | relative_url }}"
+    title="Andrew D. Burk - Curriculum Vitae">
+  </iframe>
+</div>
+
+If the embedded document does not display correctly, please use the download or open-in-new-tab options above.
